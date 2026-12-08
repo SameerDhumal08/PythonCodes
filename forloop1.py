@@ -24,3 +24,10 @@ for i in range(1, 11):
 
     else:
         print(i, "Odd")
+
+#enumrator
+names = ["Sameer", "Rahul", "Amit"]
+
+for index, name in enumerate(names):
+
+    print(index, name)
