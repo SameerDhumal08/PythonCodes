@@ -31,3 +31,10 @@ names = ["Sameer", "Rahul", "Amit"]
 for index, name in enumerate(names):
 
     print(index, name)
+
+#Iterate over a List
+
+fruits = ["Apple", "Banana", "Mango"]
+
+for fruit in fruits:
+    print(fruit)
