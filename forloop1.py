@@ -38,3 +38,9 @@ fruits = ["Apple", "Banana", "Mango"]
 
 for fruit in fruits:
     print(fruit)
+
+#Iterate over a String
+name = "SAMEER"
+
+for char in name:
+    print(char)
